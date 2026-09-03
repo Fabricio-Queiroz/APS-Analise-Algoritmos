@@ -8,7 +8,7 @@ Aplicacao desktop em Java que mede e compara o desempenho de quatro algoritmos d
 ordenacao — **Bubble Sort, Insertion Sort, Merge Sort e Quick Sort** — sob cenarios
 e tamanhos de entrada diferentes.
 
-Atividades Praticas Supervisionadas (APS) do 4o semestre de Ciencia da Computacao,
+Atividades Praticas Supervisionadas (APS) do 4º semestre de Ciencia da Computacao,
 UNIP Aracatuba.
 
 ---
